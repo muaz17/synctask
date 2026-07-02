@@ -1,6 +1,6 @@
 # SyncTask — A Distributed Collaborative To-Do List
 
-Distributed Systems project, University of Stuttgart, **SS26, Group 18**
+Distributed Systems project, **SS26, Group 18**
 (Muaz Becirovic, Kaan Özdemir, Driard Loshaj).
 
 SyncTask is a shared to-do list maintained by a group of servers. CLI clients
@@ -23,8 +23,6 @@ project rules require.
 | **Voting (leader election)** | Hardened **LCR** over a logical ring of `ip:port` ids; group view = yes; election on startup, on join, and on master failure. |
 | **Fault tolerance** | Crash + omission faults. Heartbeat detection (1 s interval, 3 s timeout), quorum commit (split-brain safe), primary-backup replication, re-election, and state transfer on rejoin/reconnect. |
 
-See [docs/architecture.md](docs/architecture.md) for the design and
-[docs/report_text.md](docs/report_text.md) for the filled-in report fields.
 
 ## Requirements
 
